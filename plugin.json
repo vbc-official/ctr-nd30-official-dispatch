@@ -1,0 +1,17 @@
+{
+  "name": "ctr-nd30-official-dispatch",
+  "displayName": "Soạn thảo Công văn hành chính chuẩn thể thức Nghị định 30/2020/NĐ-CP",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-nd30-official-dispatch",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Công văn hành chính chuẩn thể thức Nghị định 30/2020/NĐ-CP - soạn thảo Công văn hành chính giao dịch với cơ quan nhà nước | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-nd30-official-dispatch cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-nd30-official-dispatch"
+  ]
+}
